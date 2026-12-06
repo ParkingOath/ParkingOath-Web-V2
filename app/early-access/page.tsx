@@ -7,6 +7,7 @@ import {
     HiOutlineUserGroup,
 } from "react-icons/hi2";
 
+import { AppStoreButtons } from "@/components/AppStoreButtons";
 import { Container } from "@/components/Container";
 import { EarlyAccessForm } from "@/components/EarlyAccessForm";
 import { Footer } from "@/components/Footer";
@@ -37,19 +38,18 @@ export default function EarlyAccessPage() {
                             {/* Content Column */}
                             <div>
                                 <H1 className="mb-6 bg-gradient-to-r from-slate-900 to-slate-700 bg-clip-text text-transparent">
-                                    Early Driver Access
+                                    ParkingOath is live
                                 </H1>
                                 <div className="inline-block rounded-full bg-blue-100 px-3 py-1 text-sm font-semibold text-blue-600 mb-6">
-                                    Limited spots
+                                    Now live in Sydney
                                 </div>
-                                <Text size="lg" className="mb-4 text-slate-600">
-                                    We&apos;re opening ParkingOath to a limited number of early drivers ahead of
-                                    launch, so you can start booking verified spaces the moment your suburb goes
-                                    live.
+                                <Text size="lg" className="mb-6 text-slate-600">
+                                    Download the app to find and book a verified park near you, right now.
                                 </Text>
+                                <AppStoreButtons className="mb-8" />
                                 <Text size="lg" className="text-slate-600">
-                                    Early drivers are prioritised as we roll out suburb by suburb. Registering
-                                    early means you are ready to book the moment parking goes live near you.
+                                    Not in Sydney yet? We&apos;re rolling out suburb by suburb. Register below and
+                                    we&apos;ll let you know the moment parking goes live near you.
                                 </Text>
                             </div>
 

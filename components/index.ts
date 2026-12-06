@@ -1,3 +1,4 @@
+export { AppStoreButtons } from "./AppStoreButtons";
 export { Button, buttonClasses } from "./Button";
 export { Container } from "./Container";
 export { AnimatedFeatureSection } from "./AnimatedFeatureSection";

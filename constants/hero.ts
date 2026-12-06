@@ -8,7 +8,7 @@ export const HERO_CONTENT = {
     hook: "Here's the difference: find a verified park in real time, no pre-booking needed, or list your driveway and get paid the moment a booking completes.",
     cta: {
         primary: "Find parking",
-        primaryHref: "/early-access",
+        primaryHref: "/download",
         secondary: "List your space",
         secondaryHref: "/hosts#early-access-form",
     },

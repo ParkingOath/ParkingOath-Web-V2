@@ -29,8 +29,8 @@ export function ProcessSteps({
   id,
   title,
   steps,
-  ctaLabel = "Get Early Access",
-  ctaHref = "/early-access",
+  ctaLabel = "Get the app",
+  ctaHref = "/download",
   onCtaClick,
   className,
 }: ProcessStepsProps) {

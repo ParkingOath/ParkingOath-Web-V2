@@ -42,7 +42,7 @@ const HowItWorks = () => {
                     },
                 ]}
                 ctaLabel="Find parking"
-                ctaHref="/early-access"
+                ctaHref="/download"
             />
             <ProcessSteps
                 id="how-it-works-hosts"

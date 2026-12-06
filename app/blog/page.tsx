@@ -125,17 +125,17 @@ export default async function BlogPage() {
                                     Join our parking revolution today.
                                 </h2>
                                 <p className="mt-4 text-lg leading-8 text-slate-300">
-                                    Get exclusive updates and early access to our new features.
+                                    Find a verified park near you, or list your driveway and start earning.
                                 </p>
                                 <div className="mt-8 flex items-center justify-center lg:justify-start gap-x-6">
                                     <Link
-                                        href="/early-access"
+                                        href="/download"
                                         className="rounded-md bg-white px-3.5 py-2.5 text-sm font-semibold text-slate-900 shadow-sm hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                                     >
-                                        Get Early Access
+                                        Get the app
                                     </Link>
-                                    <Link href="/early-access" className="text-sm font-semibold leading-6 text-white">
-                                        Get Early Access <span aria-hidden="true">→</span>
+                                    <Link href="/hosts" className="text-sm font-semibold leading-6 text-white">
+                                        Become a host <span aria-hidden="true">→</span>
                                     </Link>
                                 </div>
                             </div>

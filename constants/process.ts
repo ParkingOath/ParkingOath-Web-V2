@@ -3,7 +3,7 @@ export const PROCESS_STEPS_CONTENT = {
         text: "How the ParkingOath app",
         highlight: "works",
     },
-    cta: "Get Early Access",
+    cta: "Get the app",
 };
 
 export const PROCESS_STEPS = [

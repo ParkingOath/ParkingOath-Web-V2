@@ -92,7 +92,7 @@ export default function DriversPage() {
                   </Text>
                 </div>
                 <div className="flex flex-wrap justify-center gap-4 lg:justify-start">
-                  <Link href="/early-access" className={buttonClasses({ size: "lg" })}>
+                  <Link href="/download" className={buttonClasses({ size: "lg" })}>
                     Find parking
                   </Link>
                 </div>
@@ -142,7 +142,7 @@ export default function DriversPage() {
             },
           ]}
           ctaLabel="Find parking"
-          ctaHref="/early-access"
+          ctaHref="/download"
         />
 
         <AnimatedFeatureSection
@@ -247,7 +247,7 @@ export default function DriversPage() {
                 Free to use. Verified spaces. Australian-built.
               </Text>
               <div className="flex justify-center">
-                <Link href="/early-access" className={buttonClasses({ size: "lg" })}>
+                <Link href="/download" className={buttonClasses({ size: "lg" })}>
                   Find parking
                 </Link>
               </div>
