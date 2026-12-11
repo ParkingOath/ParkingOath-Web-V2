@@ -128,7 +128,7 @@ export const PRIVACY_POLICY: LegalBlock[] = [
           "b": true
         },
         {
-          "t": " when you use voice search, we record your spoken request so it can be converted to text and answered. Recording only happens while you are using voice search. The recording is deleted from our systems once your request has been answered, and we do not keep a history of your voice searches."
+          "t": " when you use voice search, we record your spoken request and send the recording to OpenAI for speech-to-text processing. We also send the transcribed request, the search area and public parking recommendation details (such as title, public address or area, distance, price and availability) to OpenAI to understand and answer the request, and send the generated answer text and selected voice setting to OpenAI to generate the spoken response. Recording only happens while you are using voice search. The recording is deleted from our systems once your request has been answered, and we do not keep a history of your voice searches."
         }
       ],
       [
