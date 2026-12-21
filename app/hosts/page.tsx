@@ -14,6 +14,7 @@ import {
 import { MdOutlinePriceChange } from "react-icons/md";
 
 import { AnimatedFeatureSection } from "@/components/AnimatedFeatureSection";
+import { AppStoreButtons } from "@/components/AppStoreButtons";
 import { buttonClasses } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { EarlyAccessForm } from "@/components/EarlyAccessForm";
@@ -93,8 +94,8 @@ export default async function HostsPage() {
           <section className="border-b border-brand/20 bg-brand/5">
             <Container className="py-4">
               <p className="text-center text-sm text-slate-700">
-                Referral code <strong>{referralCode}</strong> saved. Keep this code for when
-                you sign up in the ParkingOath app.
+                Referral code <strong>{referralCode}</strong> saved. Download the ParkingOath app
+                below and enter this code when you add your space.
               </p>
             </Container>
           </section>
@@ -106,9 +107,9 @@ export default async function HostsPage() {
                 <EarlyAccessForm
                   pageName="Host"
                   redirectHref="/thank-you"
-                  title="Claim a founding host spot"
-                  description="Fill in your details to be notified when hosting access opens in your area."
-                  submitLabel="Claim My Spot"
+                  title="Want a hand getting set up?"
+                  description="Leave your details and our team will help you list your space and claim a founding host spot."
+                  submitLabel="Help Me List"
                 />
               </div>
               <div className="order-1 self-center space-y-5 rounded-3xl bg-[#1f1746] px-6 py-8 text-white shadow-sm sm:px-8 lg:order-2">
@@ -138,6 +139,10 @@ export default async function HostsPage() {
                   <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white/90">
                     No lock-in, cancel anytime
                   </div>
+                </div>
+                <div className="space-y-3 border-t border-white/15 pt-5">
+                  <Text className="font-semibold text-white">List your space in the app today</Text>
+                  <AppStoreButtons tone="light" />
                 </div>
               </div>
             </div>

@@ -1,5 +1,5 @@
 export const CTA_CONTENT = {
-    title: "Launching soon",
-    description: "ParkingOath is preparing to launch! Early access members will be first to use the parking app when it goes live. Parking, handled. A simpler way to find parking.",
-    cta: "Get Early Access",
+    title: "Now live in Sydney",
+    description: "ParkingOath is live on the App Store and Google Play. Find a verified park near you right now, or list your driveway and start earning. Parking, handled.",
+    cta: "Get the app",
 };

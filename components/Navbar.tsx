@@ -28,13 +28,14 @@ const defaultLinks: NavLink[] = [
   { label: "Ambassadors", href: "/ambassadors" },
   { label: "About", href: "/about" },
   { label: "Newsroom", href: "/newsroom" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export function Navbar({
   brand,
   brandHref = "/",
   links = defaultLinks,
-  cta = { label: "Find parking", href: "/early-access" },
+  cta = { label: "Get the app", href: "/download" },
   secondaryCta = { label: "List your space", href: "/hosts#early-access-form" },
   className,
   ...props
@@ -73,7 +74,7 @@ export function Navbar({
         </div>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-8 text-lg font-medium text-[#475569] md:flex">
+        <nav className="hidden items-center gap-8 text-lg font-medium text-[#475569] xl:flex">
           {links.map((link) => (
             <Link
               key={link.label}
@@ -86,7 +87,7 @@ export function Navbar({
         </nav>
 
         {/* Desktop CTA */}
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-3 xl:flex">
           {secondaryCta ? (
             <Link
               href={secondaryCta.href}
@@ -107,7 +108,7 @@ export function Navbar({
 
         {/* Mobile Hamburger Button */}
         <button
-          className="md:hidden p-2 text-[#475569] hover:text-black"
+          className="xl:hidden p-2 text-[#475569] hover:text-black"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label="Toggle menu"
         >
@@ -129,7 +130,7 @@ export function Navbar({
 
       {/* Mobile Menu Dropdown */}
       {isMobileMenuOpen && (
-        <div className="md:hidden border-t border-slate-200 bg-white">
+        <div className="xl:hidden border-t border-slate-200 bg-white">
           <Container reveal={false} className="flex flex-col gap-4 py-6">
             <nav className="flex flex-col gap-4 text-lg font-medium text-[#475569]">
               {links.map((link) => (

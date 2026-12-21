@@ -19,7 +19,7 @@ const hostFooterSections: FooterSection[] = [
   {
     title: "Host",
     links: [
-      { label: "Join Early Access", href: "/hosts#early-access-form" },
+      { label: "Get the app", href: "/download" },
       { label: "Get Paid", href: "/hosts#get-paid" },
       { label: "How It Works", href: "/hosts#how-it-works" },
       { label: "FAQs", href: "/hosts#host-faqs" },

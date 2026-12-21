@@ -16,7 +16,7 @@ const CtaSection = () => {
             {CTA_CONTENT.description}
           </Text>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link href="/early-access" className={buttonClasses({ size: "lg" })}>
+            <Link href="/download" className={buttonClasses({ size: "lg" })}>
               {CTA_CONTENT.cta}
             </Link>
           </div>

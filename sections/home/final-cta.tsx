@@ -9,7 +9,7 @@ const FinalCta = () => {
                 <div className="mx-auto max-w-3xl text-center">
                     <H2 className="text-white">Your park, or your payday, is one tap away.</H2>
                     <div className="mt-8 flex flex-wrap justify-center gap-4">
-                        <Link href="/early-access" className={buttonClasses({ size: "lg" })}>
+                        <Link href="/download" className={buttonClasses({ size: "lg" })}>
                             Find parking
                         </Link>
                         <Link
