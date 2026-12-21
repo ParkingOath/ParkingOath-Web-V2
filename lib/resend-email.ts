@@ -88,7 +88,7 @@ export async function sendLeadEmail({ subject, rows }: LeadEmailInput) {
   return { ok: true as const };
 }
 
-const WELCOME_EMAIL_FROM = "Arthur & Adam (ParkingOath) <team@parkingoath.com.au>";
+const WELCOME_EMAIL_FROM = "Arch & Adam (ParkingOath) <team@parkingoath.com.au>";
 const WELCOME_EMAIL_REPLY_TO = "apps@parkingoath.com";
 
 type WelcomeEmailInput = {
@@ -102,18 +102,19 @@ function buildWelcomeTextBody(firstName?: string) {
   return [
     `Hey ${greetingName},`,
     "",
-    "Thanks for reaching out to ParkingOath, we mean that. We're Arthur and Adam, the two people who got sick of circling the block looking for a park, so we decided to build something about it. We'll be in touch about your enquiry really soon, but we wanted to send this one ourselves first.",
+    "Thanks for reaching out to ParkingOath!",
     "",
-    "Here's the part that actually matters to us. Every parking app out there makes you guess and book a spot hours ahead, for a trip you haven't even planned yet. That never made sense to us. Parking is something you need right now, not something you pre-book like a dinner reservation. So we're building ParkingOath to show real spaces, free right now, the moment you actually need one.",
+    "We're Arch & Adam, two guys who got sick of circling the block looking for parking and decided to do something about it.",
     "",
-    "That's the bet we're making, and it's a big one. Honestly, we've started calling it Australia's biggest social experiment: can a whole community make parking better for itself, suburb by suburb, without a single new car park being built? You just joined it.",
+    "Real parking spaces, available in real time, when and where you need them.",
     "",
-    "We're starting small and building trust the slow way instead of the loud way, and you're now part of that from day one.",
+    "We'll be in touch shortly about your enquiry.",
     "",
-    "P.S. What brought you here? Hit reply and let us know, we read every single one.",
-    "",
-    "Cheers,",
-    "Arthur & Adam",
+    "Regards,",
+    "Arch & Adam",
+    "ParkingOath",
+    "Parking, handled",
+    "www.parkingoath.com.au",
   ].join("\n");
 }
 
@@ -123,12 +124,12 @@ function buildWelcomeHtmlBody(firstName?: string) {
   return `
     <div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#1e293b;">
       <p>Hey ${greetingName},</p>
-      <p>Thanks for reaching out to ParkingOath, we mean that. We're Arthur and Adam, the two people who got sick of circling the block looking for a park, so we decided to build something about it. We'll be in touch about your enquiry really soon, but we wanted to send this one ourselves first.</p>
-      <p>Here's the part that actually matters to us. Every parking app out there makes you guess and book a spot hours ahead, for a trip you haven't even planned yet. That never made sense to us. Parking is something you need right now, not something you pre-book like a dinner reservation. So we're building ParkingOath to show real spaces, free right now, the moment you actually need one.</p>
-      <p>That's the bet we're making, and it's a big one. Honestly, we've started calling it Australia's biggest social experiment: can a whole community make parking better for itself, suburb by suburb, without a single new car park being built? You just joined it.</p>
-      <p>We're starting small and building trust the slow way instead of the loud way, and you're now part of that from day one.</p>
-      <p><strong>P.S.</strong> What brought you here? Hit reply and let us know, we read every single one.</p>
-      <p>Cheers,<br>Arthur &amp; Adam</p>
+      <p>Thanks for reaching out to ParkingOath!</p>
+      <p>We're Arch &amp; Adam, two guys who got sick of circling the block looking for parking and decided to do something about it.</p>
+      <p>Real parking spaces, available in real time, when and where you need them.</p>
+      <p>We'll be in touch shortly about your enquiry.</p>
+      <p>Regards,<br>Arch &amp; Adam</p>
+      <p style="margin-top:16px;"><strong style="font-size:17px;color:#0f172a;">ParkingOath</strong><br><span style="color:#1d4ed8;font-weight:bold;">Parking, handled</span><br><a href="https://www.parkingoath.com.au" style="color:#1d4ed8;">www.parkingoath.com.au</a></p>
     </div>
   `;
 }
