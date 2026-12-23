@@ -5,6 +5,7 @@ import "./globals.css";
 import { GoogleAnalytics } from '@next/third-parties/google'
 import { Analytics } from "@vercel/analytics/next"
 import { MetaPixelPageViewTracker } from "@/components/MetaPixelPageViewTracker";
+import { AmbassadorPopup } from "@/components/AmbassadorPopup";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -65,6 +66,7 @@ export default function RootLayout({
         <MetaPixelPageViewTracker />
         <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID ?? ""} />
         {children}
+        <AmbassadorPopup />
         <Analytics />
       </body>
     </html>

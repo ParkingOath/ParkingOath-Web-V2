@@ -58,20 +58,29 @@ export default function AmbassadorsPage() {
                         <div className="grid items-start gap-16 lg:grid-cols-2">
                             <div>
                                 <H1 className="mb-6">Become a ParkingOath Ambassador.</H1>
+                                <Text size="lg" className="mb-4 text-slate-600">
+                                    Earn real money while making a difference in your community.
+                                </Text>
                                 <Text size="lg" className="mb-6 text-slate-600">
-                                    Help the hosts in your community get verified and earning,
-                                    and we will pay you for it. Earn $20 when a host you introduce
-                                    receives their third paid booking, plus ongoing rewards from that
-                                    host&apos;s bookings, starting with their first paid booking. No joining
-                                    fee, ever.
+                                    Simply introduce people or businesses with unused parking
+                                    spaces to ParkingOath and help them turn those spaces into
+                                    income.
                                 </Text>
-                                <Text size="lg" className="text-slate-600">
-                                    There is no script and no quota. Ambassadors reach their
-                                    community their own way, a post in a local Facebook group, a
-                                    conversation at the school gate, a flyer at the local cafe.
-                                    You choose what fits, we handle the verification, the
-                                    payments and the support behind the scenes.
+                                <p className="mb-3 text-lg font-bold text-black">How you earn:</p>
+                                <ul className="mb-6 list-disc space-y-2 pl-6 text-lg text-slate-600">
+                                    <li>Earn $20 when a host you introduce completes their third paid booking.</li>
+                                    <li>Earn 20% of ParkingOath&apos;s commission from their eligible bookings, starting with their very first paid booking.</li>
+                                    <li>No joining fees, no quotas and no parking space of your own required.</li>
+                                </ul>
+                                <Text size="lg" className="mb-6 text-slate-600">
+                                    Whether it&apos;s through friends, family, local businesses or
+                                    community groups, you choose how you connect with people. We
+                                    take care of the verification, payments and ongoing support.
                                 </Text>
+                                <p className="text-lg font-bold text-black">
+                                    Our vision is simple: Help everyday Australians earn more while
+                                    making a genuine difference in their communities.
+                                </p>
                             </div>
                             <ContactForm
                                 title="Register your interest"
